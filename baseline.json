@@ -1,0 +1,12 @@
+{
+    "monitored_files\\test1.txt": {
+        "hash": "40c7d390ded397f9655336fa9f9cfaa533b41e1f7b8efb32bc947e4a96f1802f",
+        "size": 28,
+        "last_modified": 1781610691.335718
+    },
+    "monitored_files\\test2.txt": {
+        "hash": "ee7d228adcc9f84db407dcef6a41a3c362f3d0f1fd6369fef01218765d5366db",
+        "size": 22,
+        "last_modified": 1781593241.655605
+    }
+}
